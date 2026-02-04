@@ -1,0 +1,15 @@
+# dependencies
+node_modules/
+
+# build outputs
+**/target/
+**/dist/
+**/unpackage/
+**/*.class
+**/*.jar
+**/*.jar.original
+**/maven-archiver/
+**/maven-status/
+
+# IDE
+.idea/
